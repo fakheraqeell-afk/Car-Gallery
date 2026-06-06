@@ -1,0 +1,787 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 6000px;
+    background-color: whitesmoke;
+    font-size: large;
+}
+
+
+.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: #0f4d5c;
+    z-index: 10000;
+   
+}
+
+.nav-link{
+    position: relative;
+    text-decoration: none;
+}
+
+.nav-link::after {
+  content: '';               
+  position: absolute;
+
+  bottom: -4px;              
+  left: 0;
+
+  width: 0%;                
+  height: 4px;
+
+  background-color: #e36414;
+  transition: 0.5s; 
+}
+
+
+.nav-link:hover::after {
+  width: 80%;               
+}
+
+
+
+.navimg{
+    float: left;
+    margin-left: 100px;
+    height: 65px;
+    cursor: pointer;
+    
+}
+
+.navbar ul{
+    float: right;
+    margin-right: 100px;
+    padding-top: 23px;
+    list-style: none;
+    
+}
+.navbar ul li{
+    display: inline;
+    padding-right: 15px;
+    cursor: pointer;
+    font-size: 23px;
+    color: white;
+}
+
+
+ 
+.hero{
+    position: relative;
+    margin-top: 70px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: calc(100vh - 70px);
+}
+
+.text{
+    position: absolute;
+    color: white;
+    width: 40%;
+    padding: 20px;
+    text-align: center;
+    font-size: 25px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.text h1,p, button{
+    padding: 15px;
+}
+.text p{
+    margin-top: -15px;
+}
+.text button{
+    background-color: #e36414;
+    color: white;
+    font-size: large;
+    border-radius: 10px;
+}
+
+.text button:hover{
+    background-color: white;
+    color: black;
+    font: bold;
+    transform: scale(110%);
+}
+
+h1{
+    text-align: center;
+}
+
+.line{
+    width: 20%;
+    height: 5px;
+    background-color: black;
+    margin: 0 auto;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+.container{
+    width: 80%;
+    margin: auto;
+    
+}
+
+
+
+
+/*------------------------------TEAM---------------------------------------------*/
+
+.team-parent{
+    margin-top: 50px;
+}
+
+.team-box{
+    width: 30%;
+    float: left;
+    background-color:#e1e1e1 ;
+    text-align: center;
+    padding: 15px 20px;
+    position: relative;
+    cursor: pointer;
+}
+.team-box::after{
+    content: '';
+    position: absolute;
+
+    width: 0%;
+    height: 0%;
+
+    top: 0;
+    left: 0;
+    transition: .9s;
+    background-color: #0f4d5c98;
+    z-index: 100;
+}
+
+.team-box:hover::after{
+    height: 100%;
+    width: 100%;
+    
+} 
+.team-box-2{
+    margin: 0 5%;
+}
+.team-image-box{
+    width: 90%;
+    margin: 0 auto;
+    position: relative;
+    color: white;
+}
+
+.team-image-box img{
+    width: 100%;
+}
+
+
+
+
+.team-box-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0,0.5);
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: .5s;
+}
+.team-box:hover .team-box-overlay{
+    opacity: 1;
+}
+
+.team-box-overlay i{
+    display: block;
+    background-color: darkorange;
+    width: fit-content;
+    line-height: 30px;
+    margin-left: auto;
+    padding: 5px;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+.team-info-box{
+    padding-top: 20px;
+}
+
+
+
+/*------------------------------WELCOME---------------------------------------------*/
+
+.welcome-parent{
+    margin-top: 50px;
+    
+}
+.welcome-box{
+    width: 30%;
+    position: relative;
+    float: left;
+    border: 1px solid black;
+    text-align: center;
+    padding: 40px 20px;
+    cursor: pointer;
+    
+}
+.welcome-box::before{
+    content: '';
+    position: absolute;
+
+    width: 0%;
+    height: 0%;
+
+    top: 0;
+    left: 0;
+    transition: .5s;
+    background-color: #0f4d5cba;
+    z-index: 100;
+}
+
+.welcome-box:hover::before{
+    width: 100%;
+    height: 100%;
+}
+
+.welcome-box:hover .welcome-text{
+    color: #e36414;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.welcome-box:hover .welcome-text h2{
+    color: black;
+}
+
+.welcome-box:hover .welcome-text button{
+    transform: scale(110%);
+    background-color: black;
+}
+.welcome-box-2{
+    margin: 0 5%;
+}
+
+.welcome-text h2{
+    padding-top: 10px;
+    color: #fb8b24;
+}
+
+.welcome-text p{
+    line-height: 28px;
+}
+
+.welcome-text i{
+    margin-top: -20px;
+}
+
+.welcome-text button{
+    background-color: #e36414;
+    color: white;
+    font-size: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    padding: 10px 20px;
+    border: 1px #e36414;
+}
+.welcome-text{
+    text-align: center;
+    font-size: large;
+    padding: 10px;
+    
+}
+
+
+
+
+
+/*------------------------------GALLERY---------------------------------------------*/
+.gallery-parent{
+    margin-top: 50px;
+    
+}
+
+.gallery-box{
+    width: 30%;
+    float: left;
+    text-align: center;
+    position: relative;
+    cursor: pointer;
+    border-radius: 10px;
+    
+}
+
+.gallery-image img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+.gallery-box::after{
+    content: '';
+    position:absolute ;
+
+    width: 100%;
+    height: 0;
+
+    top: 0;
+    left: 0;
+    transition: .5s;
+    background-color: #0f4d5cba;
+    z-index: 100;
+}
+
+.gallery-box:hover::after{
+    height: 100%;
+}
+
+.gallery-box-2{
+    margin: 0 5%;
+}
+
+.gallery-image-overlay{
+    position: absolute;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: .5s;
+    color: white;
+    font-size: 20px;
+    font-weight: bolder;
+    z-index: 1000;
+}
+
+.gallery-box:hover .gallery-image-overlay{
+    opacity: 1;
+}
+
+.gallery-image-overlay i{
+    margin:0 10px;
+    background-color: #e36414;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+/*------------------------------SERVICES---------------------------------------------*/
+
+.services-parent{
+    margin-top: 50px;
+}
+
+.services-box{
+    width: 30%;
+    height: 280px;
+    float: left;
+    border: 1px solid black;
+    padding: 20px;
+    cursor: pointer;  
+    position: relative;
+    
+}
+
+.services-box-2{
+    margin: 0 5%;
+}
+
+.services-box-top{
+    margin-top: 10px;
+}
+
+.services-text{
+    font-size: 20px;
+    line-height: 30px;
+    
+}
+
+
+.services-text h2{
+    color: #fb8b24;
+    padding-left: 13px;
+}
+
+.services-text i{
+    padding-left: 13px;
+}
+
+.services-box::before{
+    content: '';
+    position: absolute;
+
+    width: 0%;
+    height: 0%;
+
+    bottom: 0;
+    right: 0;
+    background-color:#0f4d5cba;
+    transition: .5s;
+}
+
+.services-box:hover::before{
+    width: 100%;
+    height: 100%;
+}
+
+/*--------------------------------------------WHY CHOOSE US----------------------------*/
+
+.newh1{
+    margin-left: -950px;
+}
+
+.line1{
+    
+    width: 4%;
+    height: 5px;
+    background-color: black;
+    margin-left: 153px;
+    border-radius: 10px;
+    margin-top: 10px;
+
+}
+.why-box{
+    width: 30%;
+    margin-top: 0px;
+    margin-left: 150px;
+   
+}
+
+.why-box img{
+    margin-top: -1000px;
+    margin-left: 720px;
+    border-radius: 10px;
+}
+
+.why-text{
+    font-size: 19px;
+}
+
+/*-----------------------------------------ICONS---------------------------*/
+.container1{
+    width: 100%;
+    margin: auto;
+    
+    
+}
+
+.icons-parent{
+    margin-top: 50px;
+    width: 100%;
+    
+}
+
+.image{
+    background-repeat: no-repeat;
+    background-size: cover;    
+    background-attachment: fixed;
+    width: 100%;
+
+   
+}
+
+.icons-box{
+    margin:70px auto;
+    width: 20%;
+    margin-left: 50px;
+    float: left;
+    
+    text-align: center;
+    font-size: 20px;
+    padding: 15px 15px;
+}
+
+.icons-box i{
+    margin: 0 auto;
+    border: 1px solid white;
+    border-radius: 50%;
+    padding: 25px;
+    color: #e36414;
+    cursor: pointer;
+   
+}
+
+.icons-box button{
+    border-radius: 50%;
+    padding: 0;
+    background-color: transparent;
+    transition: 1s;
+}
+
+.icons-box button:hover{
+    
+    background-color: rgba(128, 128, 128, 0.508);
+}
+
+.icon-text{
+    color: white;
+}
+
+.icon-text h2{
+    padding-top: 15px;
+}
+
+
+/*-------------------------------------------------PRICING------------------------------*/
+.pricing-parent{
+    margin-top: 50px;
+}
+
+.pricing-box{
+    position: relative;
+    width: 30%;
+    float: left;
+    text-align: center;
+    border: 1px solid black;
+    
+    
+}
+
+.pricing-box-2{
+    margin: 0 5%;
+}
+
+.pricing-text{
+    padding: 20px;
+    
+}
+
+.pricing-text p{
+    text-align: start;
+    margin-left: 0;
+    padding-left: 50px;
+
+}
+
+.pricing-text button{
+    margin-top: 20px;
+    border: 1px solid #e36414;
+    border-radius: 10px;
+    background-color: transparent;
+    cursor: pointer;
+    padding: 10px 25px;
+    font-size: 15px;
+    color: #e36414;
+
+}
+
+.pricing-text button:hover{
+    color: white;
+    background-color: #e36414;
+    transition: .8s;
+    z-index: 10000000000000;
+}
+
+.pricing-text p{
+    line-height:27px;
+    margin-top: -25px;
+}
+
+.pricing-text h2{
+    color: #e36414;
+}
+
+.pricing-circle{
+    margin: 40px;
+    margin-top: 20px;
+    border: 1px solid #e36414;
+    font-size: 30px;
+    border-bottom-left-radius: 50%;
+    border-bottom-right-radius: 10px;
+    border-top-left-radius:10px ;
+    border-top-right-radius: 50%;
+    padding: 40px;
+    
+}
+
+.pricing-box::before{
+    content: '';
+    position: absolute;
+
+    width: 50%;
+    height: 0;
+
+    top: 0;
+    left: 0;
+    background-color: #0f4d5c98;
+    transition: 1s;
+    z-index: -1;
+}
+
+.pricing-box:hover::before{
+    height: 100%;
+}
+.pricing-box::after{
+    content: '';
+    position: absolute;
+
+    width: 50%;
+    height: 0;
+
+    bottom: 0;
+    right: 0;
+    background-color: #0f4d5c98;
+    transition: 1s;
+    z-index: -1;
+}
+
+.pricing-box:hover::after{
+    height: 100%;
+}
+
+/*-------------------------------------------------OWNERS----------------------------*/
+.info-parent{
+    margin-top: 50px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.info-box{
+    width: 50%;
+    height: 300px;
+    float: left;
+}
+
+.info-text{
+    text-align: center;
+    color: white;
+    margin-top:100px;
+}
+
+.info-text h2{
+    padding-top: 30px;
+}
+
+.span {
+    border: 3px solid #fb8b24;
+    background-color: black;
+    padding: 20px;
+    border-radius: 50px;
+    color: #fb8b24;
+    font-size: 25px;
+}
+
+.info-text p{
+    padding: 20px 90px;
+}
+
+/*-------------------------------------------------NEWS----------------------------*/
+
+.news-parent{
+    margin-top: 50px;
+}
+
+.news-box{
+    position: relative;
+    width: 30%;
+    padding: 20px;
+    float: left;
+}
+
+.news-box-2{
+    margin: 0 5%;
+}
+
+.news-info button{
+    background-color: #e36414;
+    border: #e36414;
+    color: white;
+    border-radius: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 17px;
+    z-index: 2000;
+}
+
+.news-info button:hover{
+    background-color: white;
+    color: #e36414;
+    border:1px solid black;
+    
+}
+
+.news-info ul li{
+    display: inline;
+    padding-right: 9px;
+    
+}
+
+.news-info ul{
+    list-style: none;
+}
+
+.news-box::before{
+    content: '';
+    position: absolute;
+
+    left: 0;
+    top: 0;
+
+    width: 0;
+    height: 0;
+    background-color: #0f4d5c98;
+    transition: .9s;
+   
+}
+
+.news-box:hover::before{
+    width: 100%;
+    height: 50%;
+}
+.news-box::after{
+    content: '';
+    position: absolute;
+
+    bottom: 0;
+    right: 0;
+
+    width: 0;
+    height: 0;
+    background-color: #0f4d5c98;
+    transition: .9s;
+   
+}
+
+.news-box:hover::after{
+    width: 100%;
+    height: 50%;
+}
+
+/*-------------------------------------FOOTER-------------------------------*/
+.footer{
+    width: 100%;
+    background-color: #0f4c5c;
+    padding: 50px  0;
+}
+
+.footer-content{
+    text-align: center;
+    color: white;
+}
+
+.footer-p{
+    text-align: center;
+    padding: 20px 2px;
+    line-height: 25px;
+}
+
+.icons{
+    padding-top: 10px;
+    cursor: pointer;
+}
+
+.icons i{
+    padding-right: 5px;
+}
+
+.icons i:hover{
+    transform: rotate(10deg) scale(120%);
+}
